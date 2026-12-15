@@ -21,6 +21,17 @@ print(my_ds[3][2]['currency'])
 #In the dictionary with the key currency, add another key “amount” with value 90
 my_ds[3][2]['amount']=90
 print(my_ds)
+#Reverse 987 to 789 without using an inbuilt -method or Assigning 789 manually.
+  #   Hint: Strings can be reversed using [::] 
+my_ds[4]=str(my_ds[4])
+my_ds[4]=my_ds[4][::-1]
+my_ds[4]=int(my_ds[4])
+print(my_ds)
+my_ds[5]=list[my_ds[5]]
+print(my_ds)
+my_ds[5]='jane'
+print(my_ds)
+
 
                                                                 
                                                                           
