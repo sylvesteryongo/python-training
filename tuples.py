@@ -3,7 +3,7 @@ print(fruits)
 print(type(fruits))
 print(fruits[3])
 #slicing a tuple
-print(fruits[1:5])
+print(fruits[2:5])
 
 #convert tuple into a list[] function inorder to mutate 
 fruits=list(fruits)

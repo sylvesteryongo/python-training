@@ -34,5 +34,8 @@ print(trainees)
  #Using a function, determine the length of the list
 trainees=[[8, ['James', 'Mike']], 56]
 print(len(trainees))
+#2. Output James  from the list.
+trainees=[[8, ['James', 'Mike']], 56]
+print(trainees[0][1][0])
 
 

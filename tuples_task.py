@@ -69,3 +69,5 @@ colors=['red', 'yellow', 'blue', 'green']
 #Extend with ["purple","orange"]
 colors.extend(['purple','orange'])
 print(colors)
+colors.extend(['pink'])
+print(colors)

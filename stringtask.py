@@ -40,6 +40,9 @@ print(r)
 r= r.replace('""','')
 print(r)
 r= r.replace(',','')
+r="E","W","C"
+r = "".join(r)
+print(r)
 #Split the below sentence using a semicolon i.e ; And display length of the result. “The lazy dog; ran so fast; it hit the wall.”
 #first_name="  Joh.n"  last_name="   Do,e" Clean up and display Full name i.e John Doe 
 #Having the string r = '["E","W","C"]' #Manipulate it to display EWC
